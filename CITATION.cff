@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-YouTube-analytics, please cite it as below."
+type: software
+title: MuseAi-YouTube-analytics
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Meta Blade — Signal Lattice: a dark animated front end for automated Muse AI YouTube analytics and moderation."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-YouTube-analytics"
+url: "https://museaibot.github.io/MuseAi-YouTube-analytics/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
