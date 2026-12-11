@@ -1,4 +1,7 @@
 <div align="center">
+
+![MuseAi-YouTube-analytics](assets/hero.svg)
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-YouTube-analytics&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-YouTube-analytics banner" />
 # MuseAi-YouTube-analytics
 > Meta Blade — Signal Lattice: a dark animated front end for automated Muse AI YouTube analytics and moderation.
